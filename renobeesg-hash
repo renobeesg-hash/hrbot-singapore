@@ -1,0 +1,15 @@
+# Initialize Git (if not already done)
+git init
+
+# Add all files
+git add .
+
+# Commit
+git commit -m "Initial deployment"
+
+# Add remote
+git remote add origin https://github.com/renobeesg-hash/hrbot-singapore.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
